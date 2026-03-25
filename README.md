@@ -1,3 +1,10 @@
+<!--
+CONFIG
+FULL_NAME: Dayana Sofia Mendes Perafan
+GITHUB_USER: DayanaMendess
+EMAIL: dsmendes-2022b@corhuila.edu.co
+CODE_ORGANIZATION: code-corhuila 
+-->
 ## Hi there 👋
 
 <!--
